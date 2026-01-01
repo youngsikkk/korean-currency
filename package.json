@@ -1,0 +1,43 @@
+{
+  "name": "korean-currency",
+  "version": "1.0.0",
+  "description": "숫자를 한글 금액으로 변환 (12500 → 일만이천오백원)",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build",
+    "test": "node --test"
+  },
+  "keywords": [
+    "korean",
+    "currency",
+    "number",
+    "hangul",
+    "won",
+    "한글",
+    "금액",
+    "숫자변환",
+    "원화"
+  ],
+  "author": "youngsikkk",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/youngsikkk/korean-currency"
+  },
+  "bugs": {
+    "url": "https://github.com/youngsikkk/korean-currency/issues"
+  },
+  "homepage": "https://github.com/youngsikkk/korean-currency#readme",
+  "type": "commonjs",
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=14"
+  }
+}
